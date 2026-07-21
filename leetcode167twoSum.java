@@ -29,6 +29,7 @@ class  leetcode167twoSum{
 
         int arr[]= twoSum(numbers0, target);
         System.out.println(Arrays.toString(arr));
+        System.out.println(Arrays.toString(twoSum(numbers0, target)));
 
         int arr1[]= twoSum(numbers1, target);
         System.out.println(arr1[0] +" "+ arr1[1]);
